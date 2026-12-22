@@ -1,9 +1,7 @@
 # Credit-Card Fraud Detection — End-to-End MLOps Pipeline
 
-[![CI](https://github.com/neopentane7/mlops-fraud-detection/actions/workflows/ci.yml/badge.svg)](https://github.com/neopentane7/mlops-fraud-detection/actions/workflows/ci.yml)
-[![Security](https://github.com/neopentane7/mlops-fraud-detection/actions/workflows/security.yml/badge.svg)](https://github.com/neopentane7/mlops-fraud-detection/actions/workflows/security.yml)
-[![Live demo](https://img.shields.io/badge/live_demo-Hugging_Face_Spaces-ffab00?logo=huggingface&logoColor=white)](https://huggingface.co/spaces/neopentane7/fraud-detection-demo)
-[![Container image](https://img.shields.io/badge/image-GHCR-2496ED?logo=docker&logoColor=white)](https://github.com/neopentane7/mlops-fraud-detection/pkgs/container/mlops-fraud-detection%2Ffraud-api)
+[![CI](https://github.com/Srivatsav1298/fraud-aml-mlops-platform/actions/workflows/ci.yml/badge.svg)](https://github.com/Srivatsav1298/fraud-aml-mlops-platform/actions/workflows/ci.yml)
+[![Security](https://github.com/Srivatsav1298/fraud-aml-mlops-platform/actions/workflows/security.yml/badge.svg)](https://github.com/Srivatsav1298/fraud-aml-mlops-platform/actions/workflows/security.yml)
 [![Python 3.11](https://img.shields.io/badge/python-3.11-3776AB?logo=python&logoColor=white)](pyproject.toml)
 [![Lint: ruff](https://img.shields.io/badge/lint-ruff-261230?logo=ruff&logoColor=white)](https://github.com/astral-sh/ruff)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
@@ -20,16 +18,14 @@ in a notebook".
   automated retraining on drift.
 - **Dataset-agnostic:** the *same* config-driven pipeline runs on **three real
   datasets** — card fraud, credit default, and Bitcoin AML.
-- **Shipped, not just coded:** a [live public demo](https://huggingface.co/spaces/neopentane7/fraud-detection-demo)
-  serving the real model, a container image on GHCR, and a manual-approval
-  production release gate.
+- **Served, not just coded:** a FastAPI service with health checks and
+    prediction audit logging, plus a manual approval production release gate.
 - **Honest evaluation:** recall-first thresholding, a temporal-split analysis,
   and a documented concept-drift failure case — no cherry-picked numbers.
 
-> **🔴 Live demo:** score a transaction in your browser at
-> **[huggingface.co/spaces/neopentane7/fraud-detection-demo](https://huggingface.co/spaces/neopentane7/fraud-detection-demo)**
-> — open `/docs` for the Swagger UI. The Space trains the real model at build
-> time (public OpenML mirror, no secrets) and serves the FastAPI app.
+> **Run it locally:** follow the quick start below, then open `/docs` for the
+> Swagger UI. The original author also hosts a public demo of the upstream
+> project on Hugging Face Spaces.
 
 ```
 data source ─▶ DVC download ─▶ Pandera validate ─▶ preprocess ─▶ XGBoost train (MLflow)
